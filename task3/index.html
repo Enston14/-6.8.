@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Улучшенный светофор</title>
+    <style>
+        .traffic-light {
+            width: 100px;
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .light {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: black;
+            cursor: pointer;
+            border: 2px solid #666;
+        }
+        
+        #redLight { background: black; }
+        #yellowLight { background: black; }
+        #greenLight { background: black; }
+        
+        .active-red { background: red !important; }
+        .active-yellow { background: yellow !important; }
+        .active-green { background: green !important; }
+    </style>
+</head>
+<body>
+    <h1>Улучшенный светофор</h1>
+    <p>Кликайте на любой круг для смены цвета</p>
+    
+    <div class="traffic-light">
+        <div class="light" id="redLight"></div>
+        <div class="light" id="yellowLight"></div>
+        <div class="light" id="greenLight"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
